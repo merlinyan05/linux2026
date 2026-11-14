@@ -1,0 +1,326 @@
+{
+  "total": 80,
+  "passed": 80,
+  "checks": [
+    {
+      "case": "syntax 01-variables.sh",
+      "passed": true
+    },
+    {
+      "case": "syntax 02-quotes.sh",
+      "passed": true
+    },
+    {
+      "case": "syntax 03-greeting.sh",
+      "passed": true
+    },
+    {
+      "case": "syntax 04-compare.sh",
+      "passed": true
+    },
+    {
+      "case": "syntax 05-minimum.sh",
+      "passed": true
+    },
+    {
+      "case": "syntax 06-count-executable.sh",
+      "passed": true
+    },
+    {
+      "case": "syntax 07-prime.sh",
+      "passed": true
+    },
+    {
+      "case": "child inherits only exported var2",
+      "passed": true
+    },
+    {
+      "case": "parent keeps both variables",
+      "passed": true
+    },
+    {
+      "case": "quoting echo * => alpha.txt two words.txt",
+      "passed": true
+    },
+    {
+      "case": "quoting echo \"*\" => *",
+      "passed": true
+    },
+    {
+      "case": "quoting echo $var3 => alpha.txt two words.txt",
+      "passed": true
+    },
+    {
+      "case": "quoting echo \"$var3\" => *",
+      "passed": true
+    },
+    {
+      "case": "quoting echo '$var3' => $var3",
+      "passed": true
+    },
+    {
+      "case": "greeting 0",
+      "passed": true
+    },
+    {
+      "case": "greeting 1",
+      "passed": true
+    },
+    {
+      "case": "greeting 2",
+      "passed": true
+    },
+    {
+      "case": "greeting 3",
+      "passed": true
+    },
+    {
+      "case": "greeting 4",
+      "passed": true
+    },
+    {
+      "case": "greeting 5",
+      "passed": true
+    },
+    {
+      "case": "greeting 6",
+      "passed": true
+    },
+    {
+      "case": "greeting 7",
+      "passed": true
+    },
+    {
+      "case": "greeting 8",
+      "passed": true
+    },
+    {
+      "case": "greeting 9",
+      "passed": true
+    },
+    {
+      "case": "greeting 10",
+      "passed": true
+    },
+    {
+      "case": "greeting 11",
+      "passed": true
+    },
+    {
+      "case": "greeting 12",
+      "passed": true
+    },
+    {
+      "case": "greeting 13",
+      "passed": true
+    },
+    {
+      "case": "greeting 14",
+      "passed": true
+    },
+    {
+      "case": "greeting 15",
+      "passed": true
+    },
+    {
+      "case": "greeting 16",
+      "passed": true
+    },
+    {
+      "case": "greeting 17",
+      "passed": true
+    },
+    {
+      "case": "greeting 18",
+      "passed": true
+    },
+    {
+      "case": "greeting 19",
+      "passed": true
+    },
+    {
+      "case": "greeting 20",
+      "passed": true
+    },
+    {
+      "case": "greeting 21",
+      "passed": true
+    },
+    {
+      "case": "greeting 22",
+      "passed": true
+    },
+    {
+      "case": "greeting 23",
+      "passed": true
+    },
+    {
+      "case": "reject hour '24'",
+      "passed": true
+    },
+    {
+      "case": "reject hour '-1'",
+      "passed": true
+    },
+    {
+      "case": "reject hour 'abc'",
+      "passed": true
+    },
+    {
+      "case": "reject hour '8'",
+      "passed": true
+    },
+    {
+      "case": "reject hour ''",
+      "passed": true
+    },
+    {
+      "case": "reject extra hours",
+      "passed": true
+    },
+    {
+      "case": "compare 8/2",
+      "passed": true
+    },
+    {
+      "case": "compare 2/8",
+      "passed": true
+    },
+    {
+      "case": "compare 5/5",
+      "passed": true
+    },
+    {
+      "case": "compare -3/0",
+      "passed": true
+    },
+    {
+      "case": "compare 999999999/-999999999",
+      "passed": true
+    },
+    {
+      "case": "reject compare 'abc'",
+      "passed": true
+    },
+    {
+      "case": "reject compare '08'",
+      "passed": true
+    },
+    {
+      "case": "reject compare '1.5'",
+      "passed": true
+    },
+    {
+      "case": "reject compare '1000000000'",
+      "passed": true
+    },
+    {
+      "case": "reject compare '+2'",
+      "passed": true
+    },
+    {
+      "case": "reject compare ''",
+      "passed": true
+    },
+    {
+      "case": "compare EOF",
+      "passed": true
+    },
+    {
+      "case": "minimum ()",
+      "passed": true
+    },
+    {
+      "case": "minimum ('20000', '30000')",
+      "passed": true
+    },
+    {
+      "case": "minimum ('-7', '-8', '-1')",
+      "passed": true
+    },
+    {
+      "case": "minimum ('5',)",
+      "passed": true
+    },
+    {
+      "case": "minimum rejects text",
+      "passed": true
+    },
+    {
+      "case": "empty executable directory",
+      "passed": true
+    },
+    {
+      "case": "files hidden spaces symlink directory",
+      "passed": true
+    },
+    {
+      "case": "prime -3",
+      "passed": true
+    },
+    {
+      "case": "prime 0",
+      "passed": true
+    },
+    {
+      "case": "prime 1",
+      "passed": true
+    },
+    {
+      "case": "prime 2",
+      "passed": true
+    },
+    {
+      "case": "prime 3",
+      "passed": true
+    },
+    {
+      "case": "prime 4",
+      "passed": true
+    },
+    {
+      "case": "prime 9",
+      "passed": true
+    },
+    {
+      "case": "prime 25",
+      "passed": true
+    },
+    {
+      "case": "prime 29",
+      "passed": true
+    },
+    {
+      "case": "prime 49",
+      "passed": true
+    },
+    {
+      "case": "prime 97",
+      "passed": true
+    },
+    {
+      "case": "prime 99991",
+      "passed": true
+    },
+    {
+      "case": "reject prime ()",
+      "passed": true
+    },
+    {
+      "case": "reject prime ('abc',)",
+      "passed": true
+    },
+    {
+      "case": "reject prime ('08',)",
+      "passed": true
+    },
+    {
+      "case": "reject prime ('2', '3')",
+      "passed": true
+    },
+    {
+      "case": "reject prime ('1000000000',)",
+      "passed": true
+    }
+  ]
+}

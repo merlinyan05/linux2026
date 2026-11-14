@@ -1,0 +1,111 @@
+Q24010224 俞晓言 - Experiment 2 / 1
+$ bash /home/merlin/experiment2/src/01-variables.sh 
+Child bash:
+var1=<>
+var2=<I am global varible>
+Parent bash:
+var1=<welcome to use local variable>
+var2=<I am global varible>
+Q24010224 俞晓言 - Experiment 2 / 2
+$ bash /home/merlin/experiment2/src/02-quotes.sh 
+echo * => alpha.txt two words.txt
+echo "*" => *
+echo $var3 => alpha.txt two words.txt
+echo "$var3" => *
+echo '$var3' => $var3
+var4 (ls -l):
+total 0
+-rw-rw-r-- 1 merlin merlin 0 Nov 12 13:48 alpha.txt
+-rw-rw-r-- 1 merlin merlin 0 Nov 12 13:48 two words.txt
+command stored in var5:
+alpha.txt
+two words.txt
+Modern substitution:
+alpha.txt
+two words.txt
+Q24010224 俞晓言 - Experiment 2 / 3
+$ date -Iseconds 
+2026-11-12T13:48:51+08:00
+$ bash /home/merlin/experiment2/src/03-greeting.sh 
+Hour: 13
+Good afternoon !!
+$ bash /home/merlin/experiment2/src/03-greeting.sh 00 
+Hour: 00
+Good evening !!
+$ bash /home/merlin/experiment2/src/03-greeting.sh 01 
+Hour: 01
+Good morning !!
+$ bash /home/merlin/experiment2/src/03-greeting.sh 11 
+Hour: 11
+Good morning !!
+$ bash /home/merlin/experiment2/src/03-greeting.sh 12 
+Hour: 12
+Good afternoon !!
+$ bash /home/merlin/experiment2/src/03-greeting.sh 17 
+Hour: 17
+Good afternoon !!
+$ bash /home/merlin/experiment2/src/03-greeting.sh 18 
+Hour: 18
+Good evening !!
+$ bash /home/merlin/experiment2/src/03-greeting.sh 23 
+Hour: 23
+Good evening !!
+Q24010224 俞晓言 - Experiment 2 / 4
+$ compare input: 8 2
+Enter the first integer:
+Enter the second integer:
+8 is greater than 2
+$ compare input: 2 8
+Enter the first integer:
+Enter the second integer:
+2 is less than 8
+$ compare input: 5 5
+Enter the first integer:
+Enter the second integer:
+5 is equal to 5
+$ compare input: -3 0
+Enter the first integer:
+Enter the second integer:
+-3 is less than 0
+Q24010224 俞晓言 - Experiment 2 / 5
+$ bash /home/merlin/experiment2/src/05-minimum.sh 
+-3
+$ bash /home/merlin/experiment2/src/05-minimum.sh 20000 30000 
+20000
+$ bash /home/merlin/experiment2/src/05-minimum.sh -7 -8 -1 
+-8
+Q24010224 俞晓言 - Experiment 2 / 6
+$ bash /home/merlin/experiment2/src/06-count-executable.sh 
+Total of 0 files executable
+$ ls -la 
+total 12
+drwx------  3 merlin merlin 4096 Nov 12 13:48 .
+drwxrwxrwt 24 root   root   4096 Nov 12 13:48 ..
+-rwxr-xr-x  1 merlin merlin    0 Nov 12 13:48 .hidden-run
+drwxrwxr-x  2 merlin merlin 4096 Nov 12 13:48 directory
+-rw-r--r--  1 merlin merlin    0 Nov 12 13:48 plain.txt
+-rwxr-xr-x  1 merlin merlin    0 Nov 12 13:48 run.sh
+-rwxr-xr-x  1 merlin merlin    0 Nov 12 13:48 two words.sh
+$ bash /home/merlin/experiment2/src/06-count-executable.sh 
+Total of 3 files executable
+Q24010224 俞晓言 - Experiment 2 / 7
+$ bash /home/merlin/experiment2/src/07-prime.sh -3 
+-3 is not a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 0 
+0 is not a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 1 
+1 is not a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 2 
+2 is a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 3 
+3 is a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 4 
+4 is not a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 9 
+9 is not a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 25 
+25 is not a prime!
+$ bash /home/merlin/experiment2/src/07-prime.sh 29 
+29 is a prime!
+Q24010224 俞晓言 - Experiment 2 / 8
+PASS: 80 / 80 checks
