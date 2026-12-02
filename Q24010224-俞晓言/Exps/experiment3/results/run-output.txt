@@ -1,0 +1,53 @@
+Q24010224 俞晓言 - Experiment 3 / all
+Q24010224 俞晓言 - Experiment 3 / build
+$ make build/show_text.o build/list_directory.o build/change_directory.o
+mkdir -p build
+gcc  -std=c11 -Wall -Wextra -Wpedantic -O2 -c src/show_text.c -o build/show_text.o
+gcc  -std=c11 -Wall -Wextra -Wpedantic -O2 -c src/list_directory.c -o build/list_directory.o
+gcc  -std=c11 -Wall -Wextra -Wpedantic -O2 -c src/change_directory.c -o build/change_directory.o
+$ ls build
+change_directory.o
+list_directory.o
+show_text.o
+$ make
+gcc  build/show_text.o  -o show_text
+gcc  build/list_directory.o  -o list_directory
+gcc  build/change_directory.o  -o change_directory
+$ ls -1 show_text list_directory change_directory
+change_directory
+list_directory
+show_text
+$ make clean
+rm -f build/show_text.o build/list_directory.o build/change_directory.o
+PASS: object files removed; executables retained.
+Q24010224 俞晓言 - Experiment 3 / text
+$ ./show_text sample\ text.txt
+Linux programming
+Second line
+Last line without newline
+$ ./show_text missing.txt
+missing.txt: No such file or directory
+PASS: exact content matched; missing file rejected.
+Q24010224 俞晓言 - Experiment 3 / list
+$ ../list_directory
+.hidden
+alpha.txt
+subdir
+empty
+two words.txt
+$ ../../list_directory
+PASS: exact names matched; empty directory yielded no names.
+Q24010224 俞晓言 - Experiment 3 / cwd
+$ pwd -P
+/tmp/tmp.pxmgYjUrPl
+$ ./change_directory target\ dir
+Before: /tmp/tmp.pxmgYjUrPl
+After:  /tmp/tmp.pxmgYjUrPl/target dir
+$ pwd -P
+/tmp/tmp.pxmgYjUrPl
+$ ./change_directory missing-dir
+missing-dir: No such file or directory
+Before: /tmp/tmp.pxmgYjUrPl
+PASS: child changed directory; parent stayed; invalid targets rejected.
+
+PASS: all four checks completed.
